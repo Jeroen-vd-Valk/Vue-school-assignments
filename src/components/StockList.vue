@@ -53,6 +53,10 @@ function autoUpdate() {
 </template>
 
 <style scoped>
+table {
+  background-color: hsl(198, 50%, 95%);
+}
+
 .down {
   background-color: salmon;
 }
